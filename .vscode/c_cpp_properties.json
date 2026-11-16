@@ -1,0 +1,22 @@
+{
+  "configurations": [
+    {
+      "name": "macOS",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "/opt/homebrew/opt/fltk/include"
+      ],
+      "defines": [
+        "_LARGEFILE_SOURCE",
+        "_LARGEFILE64_SOURCE",
+        "_THREAD_SAFE",
+        "_REENTRANT"
+      ],
+      "compilerPath": "/usr/bin/clang++",
+      "cStandard": "c17",
+      "cppStandard": "c++11",
+      "intelliSenseMode": "macos-clang-arm64"
+    }
+  ],
+  "version": 4
+}
