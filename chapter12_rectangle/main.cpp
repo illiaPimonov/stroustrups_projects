@@ -7,7 +7,7 @@ int main()
 
     Simple_window window{Point{100, 100}, 500, 400, "Board"};
 
-    const int size = 80; // сторона квадрата
+    const int size = 80; 
     const int start_x = 100;
     const int start_y = 50;
 
