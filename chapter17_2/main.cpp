@@ -42,7 +42,6 @@ char *strdup(const char *line)
 
 char *findx(const char* s,const char* x)
 {
-    //первое вхождение строки х в строку s
     int size_s = len(s);
     int size_x = len(x);
 
